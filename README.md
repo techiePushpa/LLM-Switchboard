@@ -11,7 +11,15 @@
 **Select a model → Ask anything → Get an AI response.**
 
 ---
+## Getting Started
 
+### Project Overview
+LLM-Switchboard is designed to provide a structured
+interface for working with multiple Large Language Models.
+
+### Documentation
+This repository contains project information,
+setup instructions, and usage guidance.
 ## ✨ What Makes ChatForge Special?
 
 🎯 **Multi-Model Chat** — Switch between different AI models anytime.
